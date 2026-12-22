@@ -1,0 +1,99 @@
+{
+  "target": "OUT_READMIT_UNPLANNED",
+  "model": "lightgbm",
+  "cohorts": "binary",
+  "split": {
+    "target": "OUT_READMIT_UNPLANNED",
+    "seed": 0,
+    "n_train": 162809,
+    "n_calib": 28731,
+    "n_test": 47885,
+    "n_train_events": 4865,
+    "n_test_events": 1431,
+    "prevalence": 0.02988
+  },
+  "original_auroc": 0.6648,
+  "original_auprc": 0.0688,
+  "threshold": 0.028498624923372993,
+  "threshold_rule": "maximum balanced accuracy on the calibration slice",
+  "ratio_bounds": [
+    0.8,
+    1.25
+  ],
+  "reduction": {
+    "constraint": "equalized odds",
+    "eps": 0.01,
+    "max_iter": 50
+  },
+  "mitigator_groups": {
+    "sex": {
+      "Male": "Male",
+      "Female": "Female"
+    },
+    "age": {
+      "Under 65": "Under 65",
+      "65 or older": "65 or older"
+    },
+    "race": {
+      "White": "White",
+      "Non-White": "Non-White"
+    },
+    "ethnicity": {
+      "Non-Hispanic": "Non-Hispanic",
+      "Hispanic": "Hispanic"
+    },
+    "insurance": {
+      "Private": "Private",
+      "Medicare, Medicaid or uninsured": "Medicare, Medicaid or uninsured"
+    },
+    "income": {
+      "Below median": "Below median",
+      "Above median": "Above median"
+    },
+    "education": {
+      "Above median": "Above median",
+      "Below median": "Below median"
+    },
+    "residence": {
+      "Metropolitan or urban": "Metropolitan or urban",
+      "Rural": "Rural"
+    }
+  },
+  "selection_rule": "original model kept where every ratio is within bounds on the calibration slice, or where no mitigation improves on it; otherwise fewest out-of-range ratios, then smallest mean absolute log ratio, on the calibration slice",
+  "selection": {
+    "sex": {
+      "selected": "threshold_optimizer",
+      "reason": "fewest out-of-range ratios after mitigation"
+    },
+    "age": {
+      "selected": "original",
+      "reason": "already fair"
+    },
+    "race": {
+      "selected": "threshold_optimizer",
+      "reason": "fewest out-of-range ratios after mitigation"
+    },
+    "ethnicity": {
+      "selected": "threshold_optimizer",
+      "reason": "fewest out-of-range ratios after mitigation"
+    },
+    "insurance": {
+      "selected": "reduction_tree",
+      "reason": "fewest out-of-range ratios after mitigation"
+    },
+    "income": {
+      "selected": "original",
+      "reason": "already fair"
+    },
+    "education": {
+      "selected": "original",
+      "reason": "already fair"
+    },
+    "residence": {
+      "selected": "threshold_optimizer",
+      "reason": "fewest out-of-range ratios after mitigation (no adequately powered comparison on the calibration slice; selected on every cell)"
+    }
+  },
+  "n_boot": 500,
+  "runtime_seconds": 354
+}

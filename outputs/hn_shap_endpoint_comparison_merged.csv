@@ -1,0 +1,25 @@
+variable,block,mean_abs_shap_length_of_stay,share_length_of_stay,rank_length_of_stay,mean_abs_shap_readmission,share_readmission,rank_readmission,rank_change
+Primary site,Clinical and tumor,0.5227,0.1751,1,0.1705,0.0936,1,0
+Scope of regional lymph node surgery,Clinical and tumor,0.4819,0.1614,2,0.1396,0.0766,4,-2
+Tumor size (log),Clinical and tumor,0.3942,0.132,3,0.1641,0.0901,3,0
+Clinical T category,Clinical and tumor,0.2306,0.0772,4,0.0674,0.037,10,-6
+Facility annual case volume,Social and facility,0.1795,0.0601,5,0.1701,0.0934,2,3
+Insurance status,Social and facility,0.1483,0.0497,6,0.1253,0.0688,6,0
+Year of diagnosis,Clinical and tumor,0.144,0.0482,7,0.0526,0.0289,13,-6
+Histology,Clinical and tumor,0.1054,0.0353,8,0.1068,0.0586,7,1
+Age × comorbidity score,Clinical and tumor,0.1013,0.0339,9,0.0919,0.0504,9,0
+Age,Clinical and tumor,0.1008,0.0338,10,0.0589,0.0323,12,-2
+Facility type,Social and facility,0.0887,0.0297,11,0.0612,0.0336,11,0
+Clinical stage group,Clinical and tumor,0.0816,0.0273,12,0.0295,0.0162,20,-8
+Systemic therapy–surgery sequence,Clinical and tumor,0.0627,0.021,13,0.0519,0.0285,14,-1
+State Medicaid expansion status,Social and facility,0.0556,0.0186,14,0.1254,0.0688,5,9
+Clinical N category,Clinical and tumor,0.0502,0.0168,15,0.0516,0.0283,15,0
+Race and ethnicity,Social and facility,0.0453,0.0152,16,0.0259,0.0142,21,-5
+Distance to facility (log miles),Social and facility,0.0426,0.0143,17,0.1001,0.0549,8,9
+"Area education, no high school diploma (quartile)",Social and facility,0.0408,0.0137,18,0.0481,0.0264,17,1
+AJCC staging edition,Clinical and tumor,0.0259,0.0087,19,0.0184,0.0101,23,-4
+Charlson-Deyo comorbidity score,Clinical and tumor,0.0231,0.0078,20,0.0347,0.019,19,1
+Area median household income (quartile),Social and facility,0.022,0.0074,21,0.023,0.0126,22,-1
+Urban–rural residence,Social and facility,0.022,0.0074,22,0.0368,0.0202,18,4
+Sex,Clinical and tumor,0.0106,0.0036,23,0.0511,0.028,16,7
+Radiation–surgery sequence,Clinical and tumor,0.0058,0.0019,24,0.0168,0.0092,24,0

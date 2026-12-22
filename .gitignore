@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.pytest_cache/
+
+# NCDB Participant User File source data. Governed by the NCDB Data Use
+# Agreement and never committed.
+NCDB_PUF_DATA_*/
+
+# Record-level derivatives of the NCDB data (cohorts, modeling frames,
+# predictions, per-record SHAP values). Same constraint; rebuild locally.
+*.parquet
+*.npz
+*.pkl
+exports/

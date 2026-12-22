@@ -1,0 +1,132 @@
+{
+  "attrition": [
+    {
+      "step": "All records in the ten PUF files",
+      "n": 663248,
+      "dropped": 0
+    },
+    {
+      "step": "Malignant behavior /3",
+      "n": 649953,
+      "dropped": 13295
+    },
+    {
+      "step": "Definitive site-directed surgery (30-80 / A300-A800)",
+      "n": 289691,
+      "dropped": 360262
+    },
+    {
+      "step": "Analytic Class of Case 10-22",
+      "n": 285096,
+      "dropped": 4595
+    },
+    {
+      "step": "Exclude diagnosis year >= 2023",
+      "n": 248725,
+      "dropped": 36371
+    },
+    {
+      "step": "Exclude M1 / stage IVC",
+      "n": 245731,
+      "dropped": 2994
+    },
+    {
+      "step": "Exclude palliative-intent surgery",
+      "n": 244142,
+      "dropped": 1589
+    },
+    {
+      "step": "Exclude unknown surgery code",
+      "n": 244142,
+      "dropped": 0
+    }
+  ],
+  "n_final": 244142,
+  "per_site": {
+    "tongue": {
+      "label": "Tongue",
+      "records_read": 213590,
+      "n_final": 76783
+    },
+    "gum_other_mouth": {
+      "label": "Gum and other mouth",
+      "records_read": 95482,
+      "n_final": 50991
+    },
+    "mouth_floor": {
+      "label": "Floor of mouth",
+      "records_read": 32846,
+      "n_final": 18686
+    },
+    "lip": {
+      "label": "Lip",
+      "records_read": 21286,
+      "n_final": 8649
+    },
+    "tonsil": {
+      "label": "Tonsil",
+      "records_read": 125487,
+      "n_final": 37718
+    },
+    "oropharynx": {
+      "label": "Oropharynx",
+      "records_read": 39551,
+      "n_final": 4584
+    },
+    "nasopharynx": {
+      "label": "Nasopharynx",
+      "records_read": 26029,
+      "n_final": 561
+    },
+    "hypopharynx": {
+      "label": "Hypopharynx",
+      "records_read": 35373,
+      "n_final": 4537
+    },
+    "pharynx_other": {
+      "label": "Other oral cavity and pharynx",
+      "records_read": 8448,
+      "n_final": 977
+    },
+    "salivary": {
+      "label": "Major salivary gland",
+      "records_read": 65156,
+      "n_final": 40656
+    }
+  },
+  "by_histology": {
+    "SCC, NOS": 129433,
+    "SCC, keratinizing": 43035,
+    "Mucoepidermoid carcinoma": 13162,
+    "SCC, non-keratinizing": 10112,
+    "Adenoid cystic carcinoma": 5864,
+    "SCC, HPV-positive": 5476,
+    "Acinic cell carcinoma": 5427,
+    "Basaloid SCC": 3569,
+    "Adenocarcinoma, NOS": 3439,
+    "Verrucous carcinoma": 2618,
+    "Carcinoma, NOS": 2400,
+    "Salivary duct carcinoma": 2169,
+    "Carcinoma ex pleomorphic adenoma": 1595,
+    "Polymorphous adenocarcinoma": 1504,
+    "Spindle cell SCC": 1250
+  },
+  "by_family": {
+    "squamous": 195493,
+    "non_squamous": 35560,
+    "other": 13089
+  },
+  "by_site_group": {
+    "oral_cavity": 146460,
+    "oropharynx": 42302,
+    "salivary": 40656,
+    "lip": 8649,
+    "hypopharynx": 4537,
+    "pharynx_other": 977,
+    "nasopharynx": 561
+  },
+  "n_squamous": 195493,
+  "surgery_definition": "RX_SUMM_SURG_PRIM_SITE 30-80 OR RX_SUMM_SURG_PRIM_SITE_2023 A300-A800, applied uniformly across all ten sites. NOTE: STORE site-specific surgery codes are not identical across primary sites; 30-80 spans radical/major resection everywhere but the exact procedures differ. Requires surgeon review before any clinical claim.",
+  "n_frame": 244142,
+  "dropped_blank_age_or_sex": 0
+}

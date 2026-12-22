@@ -1,0 +1,99 @@
+{
+  "target": "OUT_HIGH_LOS",
+  "model": "lightgbm",
+  "cohorts": "binary",
+  "split": {
+    "target": "OUT_HIGH_LOS",
+    "seed": 0,
+    "n_train": 148500,
+    "n_calib": 26207,
+    "n_test": 43677,
+    "n_train_events": 15833,
+    "n_test_events": 4657,
+    "prevalence": 0.10662
+  },
+  "original_auroc": 0.8329,
+  "original_auprc": 0.3626,
+  "threshold": 0.11583348223198087,
+  "threshold_rule": "maximum balanced accuracy on the calibration slice",
+  "ratio_bounds": [
+    0.8,
+    1.25
+  ],
+  "reduction": {
+    "constraint": "equalized odds",
+    "eps": 0.01,
+    "max_iter": 50
+  },
+  "mitigator_groups": {
+    "sex": {
+      "Female": "Female",
+      "Male": "Male"
+    },
+    "age": {
+      "65 or older": "65 or older",
+      "Under 65": "Under 65"
+    },
+    "race": {
+      "White": "White",
+      "Non-White": "Non-White"
+    },
+    "ethnicity": {
+      "Non-Hispanic": "Non-Hispanic",
+      "Hispanic": "Hispanic"
+    },
+    "insurance": {
+      "Medicare, Medicaid or uninsured": "Medicare, Medicaid or uninsured",
+      "Private": "Private"
+    },
+    "income": {
+      "Below median": "Below median",
+      "Above median": "Above median"
+    },
+    "education": {
+      "Below median": "Below median",
+      "Above median": "Above median"
+    },
+    "residence": {
+      "Metropolitan or urban": "Metropolitan or urban",
+      "Rural": "Rural"
+    }
+  },
+  "selection_rule": "original model kept where every ratio is within bounds on the calibration slice, or where no mitigation improves on it; otherwise fewest out-of-range ratios, then smallest mean absolute log ratio, on the calibration slice",
+  "selection": {
+    "sex": {
+      "selected": "original",
+      "reason": "already fair"
+    },
+    "age": {
+      "selected": "threshold_optimizer",
+      "reason": "fewest out-of-range ratios after mitigation"
+    },
+    "race": {
+      "selected": "threshold_optimizer",
+      "reason": "fewest out-of-range ratios after mitigation"
+    },
+    "ethnicity": {
+      "selected": "threshold_optimizer",
+      "reason": "fewest out-of-range ratios after mitigation"
+    },
+    "insurance": {
+      "selected": "threshold_optimizer",
+      "reason": "fewest out-of-range ratios after mitigation"
+    },
+    "income": {
+      "selected": "threshold_optimizer",
+      "reason": "fewest out-of-range ratios after mitigation"
+    },
+    "education": {
+      "selected": "threshold_optimizer",
+      "reason": "fewest out-of-range ratios after mitigation"
+    },
+    "residence": {
+      "selected": "original",
+      "reason": "already fair"
+    }
+  },
+  "n_boot": 500,
+  "runtime_seconds": 14358
+}

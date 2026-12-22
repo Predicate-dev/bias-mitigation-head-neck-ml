@@ -1,0 +1,45 @@
+target,min_n,hist_label,hist_family,histology,n_test,n_events,prevalence,auprc_logistic_l2,auroc_logistic_l2,auprc_xgboost,auroc_xgboost,auprc_xgboost_depth1,auroc_xgboost_depth1,auprc_mlp,auroc_mlp,auprc_random_forest,auroc_random_forest,auprc_lightgbm,auroc_lightgbm,auprc_charlson_only,auroc_charlson_only,scorable
+OUT_HIGH_LOS,100,"SCC, NOS",squamous,8070,22897,2792,0.1219,0.3562,0.81496,0.37167,0.82297,0.35088,0.81222,0.36735,0.81944,0.34986,0.81277,0.37172,0.82361,0.14159,0.55723,True
+OUT_HIGH_LOS,100,"SCC, keratinizing",squamous,8071,7994,1237,0.1547,0.36509,0.77942,0.38903,0.7919,0.36064,0.77687,0.38285,0.78804,0.36261,0.77865,0.39059,0.79223,0.1708,0.54406,True
+OUT_HIGH_LOS,100,Mucoepidermoid carcinoma,non_squamous,8430,2326,69,0.0297,0.16625,0.80542,0.18045,0.81211,0.17192,0.80962,0.17203,0.81489,0.16583,0.82467,0.18474,0.80611,0.03012,0.50846,True
+OUT_HIGH_LOS,100,"SCC, non-keratinizing",squamous,8072,1832,129,0.0704,0.26282,0.7739,0.26429,0.78679,0.25629,0.76959,0.25847,0.77523,0.27273,0.78798,0.26721,0.7897,0.08761,0.57307,True
+OUT_HIGH_LOS,100,Adenoid cystic carcinoma,non_squamous,8200,1019,45,0.0442,0.23808,0.81078,0.2165,0.82255,0.25076,0.80002,0.19719,0.82472,0.22855,0.79214,0.19546,0.81959,0.05307,0.56548,True
+OUT_HIGH_LOS,100,"SCC, HPV-positive",squamous,8085,972,36,0.037,0.12484,0.70682,0.1065,0.75917,0.08247,0.67156,0.11453,0.74273,0.08837,0.73377,0.11065,0.75365,0.04648,0.57433,True
+OUT_HIGH_LOS,100,Acinic cell carcinoma,non_squamous,8550,967,9,0.0093,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"Adenocarcinoma, NOS",non_squamous,8140,624,36,0.0577,0.23196,0.77027,0.23694,0.77088,0.21714,0.76568,0.27248,0.77901,0.1948,0.76479,0.23657,0.77121,0.0552,0.46136,True
+OUT_HIGH_LOS,100,Basaloid SCC,squamous,8083,616,61,0.099,0.35909,0.80848,0.40299,0.81822,0.35492,0.79362,0.37115,0.81099,0.38453,0.81232,0.4185,0.81988,0.1341,0.59991,True
+OUT_HIGH_LOS,100,Verrucous carcinoma,squamous,8051,454,35,0.0771,0.35863,0.86778,0.36726,0.86996,0.4434,0.87269,0.36382,0.85755,0.38127,0.86805,0.35623,0.86376,0.10967,0.61797,True
+OUT_HIGH_LOS,100,"Carcinoma, NOS",non_squamous,8010,437,16,0.0366,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Salivary duct carcinoma,non_squamous,8500,365,8,0.0219,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Other (rare histology),other,86 codes,360,17,0.0472,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Carcinoma ex pleomorphic adenoma,non_squamous,8941,311,8,0.0257,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Polymorphous adenocarcinoma,non_squamous,8525,307,18,0.0586,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Spindle cell SCC,squamous,8074,223,35,0.157,0.34547,0.76626,0.41192,0.78845,0.32756,0.76884,0.33968,0.78024,0.34554,0.76109,0.43767,0.80152,0.19282,0.58891,True
+OUT_HIGH_LOS,100,Epithelial-myoepithelial carcinoma,non_squamous,8562,219,4,0.0183,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Myoepithelial carcinoma,non_squamous,8982,196,6,0.0306,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Basal cell adenocarcinoma,non_squamous,8147,167,0,0.0,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Papillary SCC,squamous,8052,163,12,0.0736,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"SCC, HPV-negative",squamous,8086,127,17,0.1339,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Secretory carcinoma,non_squamous,8502,119,1,0.0084,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"Clear cell adenocarcinoma, NOS",non_squamous,8310,88,8,0.0909,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"Mixed tumor, malignant, NOS",non_squamous,8940,83,1,0.012,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"Melanoma, NOS",non_squamous,8720,82,7,0.0854,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Lymphoepithelial carcinoma,squamous,8082,76,2,0.0263,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Adenosquamous carcinoma,squamous,8560,74,11,0.1486,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Oncocytic carcinoma,non_squamous,8290,67,2,0.0299,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"Neuroendocrine carcinoma, NOS",non_squamous,8246,53,2,0.0377,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"Small cell carcinoma, NOS",non_squamous,8041,50,1,0.02,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Adenoid (acantholytic) SCC,squamous,8075,46,10,0.2174,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"Carcinosarcoma, NOS",non_squamous,8980,39,3,0.0769,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"Spindle cell carcinoma, NOS",squamous,8032,36,6,0.1667,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"Cystadenocarcinoma, NOS",non_squamous,8440,32,0,0.0,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"Basal cell carcinoma, NOS",non_squamous,8090,30,0,0.0,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Pleomorphic carcinoma,non_squamous,8022,30,1,0.0333,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Pseudosarcomatous carcinoma,squamous,8033,30,2,0.0667,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"SCC, microinvasive",squamous,8076,28,0,0.0,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"Neoplasm, malignant",non_squamous,8000,27,1,0.037,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Mucinous adenocarcinoma,non_squamous,8480,25,4,0.16,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"SCC, small cell, non-keratinizing",squamous,8073,25,2,0.08,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"Carcinoma, undifferentiated, NOS",non_squamous,8020,24,3,0.125,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,Merkel cell carcinoma,non_squamous,8247,20,0,0.0,,,,,,,,,,,,,,,False
+OUT_HIGH_LOS,100,"Large cell carcinoma, NOS",non_squamous,8012,17,0,0.0,,,,,,,,,,,,,,,False

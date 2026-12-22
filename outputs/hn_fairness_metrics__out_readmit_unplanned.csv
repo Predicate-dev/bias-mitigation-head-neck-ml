@@ -1,0 +1,6 @@
+metric,abbreviation,rate_compared,formula,interpretation
+Equal opportunity ratio,EOR,True-positive rate,TP / (TP + FN),Patients who have the outcome are identified at the same rate in both groups.
+Predictive parity ratio,PPR,Positive predictive value,TP / (TP + FP),A positive prediction is equally likely to be correct in both groups.
+Statistical parity ratio,SPR,Positive prediction rate,(TP + FP) / N,"Both groups are flagged at the same overall rate, whatever the true outcome."
+Accuracy equality ratio,AER,Accuracy,(TP + TN) / N,Predictions are correct at the same overall rate in both groups.
+Predictive equality ratio,PER,False-positive rate,FP / (FP + TN),Patients who do not have the outcome are wrongly flagged at the same rate in both groups.

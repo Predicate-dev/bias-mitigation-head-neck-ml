@@ -1,0 +1,7 @@
+target,min_n,model,delta_mean,delta_lo95,delta_hi95,boot_p,significant,n_boot
+OUT_HIGH_LOS,100,xgboost,0.019638,0.013514,0.025235,0.0,True,500
+OUT_HIGH_LOS,100,xgboost_depth1,-0.003261,-0.006847,0.000198,0.092,False,500
+OUT_HIGH_LOS,100,mlp,0.01474,0.00799,0.021471,0.0,True,500
+OUT_HIGH_LOS,100,random_forest,-0.00272,-0.009196,0.003504,0.444,False,500
+OUT_HIGH_LOS,100,lightgbm,0.02002,0.014008,0.025764,0.0,True,500
+OUT_HIGH_LOS,100,charlson_only,-0.21974,-0.231216,-0.206573,0.0,True,500

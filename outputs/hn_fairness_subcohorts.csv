@@ -1,0 +1,23 @@
+attribute,attribute_label,level,role,n_train,events_train,n_calib,events_calib,n_test,events_test,event_rate_test,adequately_powered
+sex,Sex,Male,reference,93928,10233,16503,1806,27587,3035,0.11,True
+sex,Sex,Female,comparison,54572,5600,9704,988,16090,1622,0.1008,True
+age,Age,Under 65,reference,81680,7972,14380,1409,24050,2307,0.0959,True
+age,Age,65 or older,comparison,66820,7861,11827,1385,19627,2350,0.1197,True
+race,Race,White,reference,120330,11944,21177,2084,35372,3532,0.0999,True
+race,Race,Non-White,comparison,15506,2394,2811,408,4596,693,0.1508,True
+race,Race,Unknown,excluded,12664,1495,2219,302,3709,432,0.1165,True
+ethnicity,Ethnicity,Non-Hispanic,reference,136442,14403,24102,2510,40136,4251,0.1059,True
+ethnicity,Ethnicity,Hispanic,comparison,6718,914,1217,194,1977,258,0.1305,True
+ethnicity,Ethnicity,Unknown,excluded,5340,516,888,90,1564,148,0.0946,True
+insurance,Insurance,Private,reference,63475,4677,11176,806,18640,1346,0.0722,True
+insurance,Insurance,"Medicare, Medicaid or uninsured",comparison,80189,10631,14184,1902,23638,3165,0.1339,True
+insurance,Insurance,Unknown,excluded,4836,525,847,86,1399,146,0.1044,True
+income,Area income,Above median,reference,80317,7872,14195,1352,23595,2262,0.0959,True
+income,Area income,Below median,comparison,46450,5670,8175,1019,13593,1687,0.1241,True
+income,Area income,Unknown,excluded,21733,2291,3837,423,6489,708,0.1091,True
+education,Area education,Above median,reference,71986,6677,12770,1156,21176,1910,0.0902,True
+education,Area education,Below median,comparison,55011,6888,9639,1219,16075,2043,0.1271,True
+education,Area education,Unknown,excluded,21503,2268,3798,419,6426,704,0.1096,True
+residence,Residence,Metropolitan or urban,reference,135150,14430,23849,2558,39808,4227,0.1062,True
+residence,Residence,Rural,comparison,5899,635,1016,105,1743,190,0.109,True
+residence,Residence,Unknown,excluded,7451,768,1342,131,2126,240,0.1129,True

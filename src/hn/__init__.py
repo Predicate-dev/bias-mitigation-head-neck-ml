@@ -1,0 +1,20 @@
+# Copyright 2026 Shravan Balaji and Joshua Zhao
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+"""Head and neck multi-site extension of the salivary pipeline.
+
+Reuses `salivary.io`, `salivary.features` and `salivary.models` wholesale; adds a
+primary-site registry, a multi-file cohort builder, and a site-general modeling
+frame that does not depend on salivary-specific AJCC derivation rules.
+"""

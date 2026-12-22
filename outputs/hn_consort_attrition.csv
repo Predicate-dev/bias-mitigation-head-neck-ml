@@ -1,0 +1,12 @@
+step,criterion,excluded,remaining,branch
+0,Records in the ten NCDB PUF head and neck site files,0,663248,False
+1,Malignant behaviour (ICD-O-3 behaviour code 3),13295,649953,False
+2,Definitive surgery of the primary site (surgery codes 30–80 or A300–A800),360262,289691,False
+3,Analytic class of case (10–22),4595,285096,False
+4,Diagnosed 2004–2022,36371,248725,False
+5,No distant metastasis (M1) or stage IVC,2994,245731,False
+6,Surgery not palliative in intent,1589,244142,False
+7,Surgery code recorded,0,244142,False
+8,Age recorded and sex male or female,0,244142,False
+9,Outcome recorded: extended length of stay (analytic set for that model),25758,218384,True
+10,Outcome recorded: unplanned 30-day readmission (analytic set for that model),4717,239425,True

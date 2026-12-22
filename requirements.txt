@@ -1,0 +1,29 @@
+# Versions in brackets are the ones the committed outputs were produced with
+# (Python 3.14).
+
+pandas>=2.0            # [2.3.3]
+numpy>=1.24            # [2.4.6]
+scipy>=1.11            # [1.18.0]
+pyarrow>=14.0          # [25.0.0]
+scikit-learn>=1.3      # [1.9.0]
+
+# models
+lightgbm>=4.0          # [4.7.0]
+xgboost>=2.0           # [3.3.0]
+imbalanced-learn>=0.12 # [0.14.2] pipeline class only; no resampling is used
+
+# calibration slope and intercept
+statsmodels>=0.14      # [0.14.6]
+
+# feature importance
+shap>=0.44             # [0.52.0]
+
+# fairness ratios and bias mitigation
+fairlearn>=0.12        # [0.14.0]
+
+# figures and the Word copy of Table 1
+matplotlib>=3.7        # [3.11.1]
+python-docx>=1.0
+
+# tests
+pytest>=7.0

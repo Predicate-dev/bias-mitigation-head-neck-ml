@@ -1,0 +1,9 @@
+attribute,selection_on_powered_cells,selected,mitigation_applied,best_mitigation,improves_on_original,reason,original_n_outside,threshold_optimizer_n_outside,reduction_tree_n_outside,reduction_forest_n_outside,original_mean_abs_log_ratio,threshold_optimizer_mean_abs_log_ratio,reduction_tree_mean_abs_log_ratio,reduction_forest_mean_abs_log_ratio
+sex,True,threshold_optimizer,True,threshold_optimizer,True,fewest out-of-range ratios after mitigation,2,0,0,0,0.1395,0.0425,0.0534,0.0642
+age,True,original,False,threshold_optimizer,False,already fair,0,1,1,1,0.182,0.0538,0.117,0.0919
+race,True,threshold_optimizer,True,threshold_optimizer,True,fewest out-of-range ratios after mitigation,1,0,0,1,0.1518,0.0374,0.0395,0.0822
+ethnicity,True,threshold_optimizer,True,threshold_optimizer,True,fewest out-of-range ratios after mitigation,1,1,1,1,0.1952,0.0713,0.0877,0.1107
+insurance,True,reduction_tree,True,reduction_tree,True,fewest out-of-range ratios after mitigation,5,1,1,1,0.3662,0.1106,0.1013,0.1172
+income,True,original,False,threshold_optimizer,True,already fair,0,0,0,0,0.1317,0.0241,0.03,0.0553
+education,True,original,False,reduction_tree,True,already fair,0,1,0,1,0.1426,0.0557,0.0543,0.0546
+residence,False,threshold_optimizer,True,threshold_optimizer,True,fewest out-of-range ratios after mitigation (no adequately powered comparison on the calibration slice; selected on every cell),3,0,1,0,0.2192,0.0445,0.0921,0.0946
